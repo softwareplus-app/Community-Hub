@@ -170,9 +170,9 @@ export default function Home() {
                       <p className="text-sm text-muted-foreground">Multi-instrumentalist & music theory coach</p>
                     </div>
                   </div>
-                  <div className="mt-3 pt-3 border-t border-secondary/15 flex items-center gap-2 text-sm text-foreground/80">
-                    <Users className="w-4 h-4 text-secondary shrink-0" />
-                    <span>Supported by a team of skilled instructors under his guidance</span>
+                  <div className="mt-3 pt-3 border-t border-secondary/15 flex items-start gap-2 text-sm text-foreground/80">
+                    <Users className="w-4 h-4 text-secondary shrink-0 mt-0.5" />
+                    <span>Supported by a team of skilled instructors including <span className="font-semibold text-foreground">Mrs. Green</span></span>
                   </div>
                 </div>
 
@@ -254,9 +254,9 @@ export default function Home() {
                       <p className="text-sm text-muted-foreground">Certified fitness trainer & wellness coach</p>
                     </div>
                   </div>
-                  <div className="mt-3 pt-3 border-t border-primary/15 flex items-center gap-2 text-sm text-foreground/80">
-                    <Users className="w-4 h-4 text-primary shrink-0" />
-                    <span>Supported by a team of certified trainers under his leadership</span>
+                  <div className="mt-3 pt-3 border-t border-primary/15 flex items-start gap-2 text-sm text-foreground/80">
+                    <Users className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                    <span>Supported by a team of certified trainers including <span className="font-semibold text-foreground">Ms. Moskowitz</span></span>
                   </div>
                 </div>
 
@@ -334,11 +334,15 @@ export default function Home() {
                 <div className="mt-3 flex flex-col sm:flex-row gap-6 justify-center text-sm text-muted-foreground">
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-primary" />
-                    <span>Weekends: 9 AM – 9 PM</span>
+                    <span>Mon–Thu: 3 PM – 9 PM</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-primary" />
-                    <span>Mon–Fri: 3 PM – 9 PM</span>
+                    <span>Fri: 3 PM – 7:30 PM</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Clock className="w-4 h-4 text-primary" />
+                    <span>Sat–Sun: Closed</span>
                   </div>
                 </div>
               </div>
