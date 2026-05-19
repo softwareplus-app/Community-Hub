@@ -251,12 +251,12 @@ export default function Home() {
                     <div>
                       <p className="text-xs font-semibold text-primary uppercase tracking-wider">Led By</p>
                       <p className="text-lg font-bold text-foreground font-display leading-tight">Mr. Mandel</p>
-                      <p className="text-sm text-muted-foreground">Certified fitness trainer & wellness coach</p>
+                      <p className="text-sm text-muted-foreground">Fitness trainer & wellness coach</p>
                     </div>
                   </div>
                   <div className="mt-3 pt-3 border-t border-primary/15 flex items-start gap-2 text-sm text-foreground/80">
                     <Users className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                    <span>Supported by a team of certified trainers including <span className="font-semibold text-foreground">Ms. Moskowitz</span></span>
+                    <span>Supported by a team of trainers including <span className="font-semibold text-foreground">Ms. Moskowitz</span></span>
                   </div>
                 </div>
 
