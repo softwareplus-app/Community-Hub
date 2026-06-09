@@ -50,7 +50,7 @@ export function Footer() {
                 <Clock className="w-5 h-5 shrink-0" />
                 <div>
                   <p>Mon – Thu: 3:00 PM – 9:00 PM</p>
-                  <p>Fri: 3:00 PM – 7:30 PM</p>
+                  <p>Fri: 10:00 AM – 1:00 PM</p>
                   <p>Sat – Sun: Closed</p>
                 </div>
               </div>
