@@ -338,7 +338,7 @@ export default function Home() {
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-primary" />
-                    <span>Fri: 10 AM – 1 PM</span>
+                    <span>Fri: 10 AM – 12 PM</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-primary" />
