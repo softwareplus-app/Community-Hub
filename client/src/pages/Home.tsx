@@ -334,7 +334,7 @@ export default function Home() {
                 <div className="mt-3 flex flex-col sm:flex-row gap-6 justify-center text-sm text-muted-foreground">
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-primary" />
-                    <span>Mon–Thu: 3 PM – 9 PM</span>
+                    <span>Mon–Thu: 3 PM – 11 PM</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-primary" />
